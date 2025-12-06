@@ -1,0 +1,46 @@
+16:44:17.128 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002 Login text****
+16:44:24.986 [main] INFO  testCases.TC002_LoginTest - ****Finished TC_002 Login text****
+19:50:18.891 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\master.xml] otherwise TestNG may fail or not work as expected.
+19:50:20.057 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\master.xml
+
+19:51:15.399 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\master.xml] otherwise TestNG may fail or not work as expected.
+19:51:16.371 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\master.xml
+
+19:52:00.178 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003 ****
+19:52:07.105 [main] INFO  testCases.TC003_LoginDDT - **** Finished TC003 ****
+19:52:07.404 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003 ****
+19:52:30.389 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003 ****
+19:52:52.333 [main] INFO  testCases.TC003_LoginDDT - **** Starting TC003 ****
+19:54:12.784 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\grouping.xml] otherwise TestNG may fail or not work as expected.
+19:54:13.871 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\grouping.xml
+
+19:57:34.996 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\grouping.xml] otherwise TestNG may fail or not work as expected.
+19:57:36.071 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\grouping.xml
+
+19:59:38.304 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\grouping.xml] otherwise TestNG may fail or not work as expected.
+19:59:39.319 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\grouping.xml
+
+20:06:00.661 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\grouping.xml] otherwise TestNG may fail or not work as expected.
+20:06:02.005 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\grouping.xml
+
+20:10:28.395 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\grouping.xml] otherwise TestNG may fail or not work as expected.
+20:10:29.335 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\grouping.xml
+
+20:13:05.533 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\grouping.xml] otherwise TestNG may fail or not work as expected.
+20:13:06.605 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\grouping.xml
+
+20:16:44.910 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\grouping.xml] otherwise TestNG may fail or not work as expected.
+20:16:46.102 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\sumanth jv\opencart121\grouping.xml
+
+12:06:33.595 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\sumanth jv\opencart121\master.xml] otherwise TestNG may fail or not work as expected.
+12:07:03.636 [main] INFO  testCases.TC002_LoginTest - ****Starting TC_002 Login text****
+12:07:09.332 [main] INFO  testCases.TC002_LoginTest - ****Finished TC_002 Login text****

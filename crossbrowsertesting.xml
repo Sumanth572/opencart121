@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" thread-count="5" parallel="tests">
+  <test name="Chrome Tests">
+  <parameter name="os" value="Windows"></parameter>
+  <parameter name="browser" value="chrome"></parameter>
+  
+    <classes>
+      <class name="testCases.TC001_AccountRegistrationTest"/>
+    </classes>
+  </test>
+  <test name="Edge Tests">
+  <parameter name="os" value="Windows"></parameter>
+  <parameter name="browser" value="edge"></parameter>
+  
+    <classes>
+      <class name="testCases.TC001_AccountRegistrationTest"/>
+    </classes>
+  </test>
+</suite>
